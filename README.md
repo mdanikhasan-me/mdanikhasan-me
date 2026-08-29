@@ -10,4 +10,4 @@ Right now that attention is on local AI, but running other people's models stopp
 
 <br clear="right">
 
-The pinned repos show the mess better than I can explain it. My portfolio and every way to reach me, from LinkedIn to Discord, all live at **[mdanikhasan.com](https://mdanikhasan.com)**.
+The pinned repos show the mess better than I can explain it. My portfolio and every way to reach me, all my social contact, all live at **[mdanikhasan.com](https://mdanikhasan.com)**.
