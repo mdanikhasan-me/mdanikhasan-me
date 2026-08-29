@@ -2,7 +2,7 @@
   <img src="./assets/profile/hero.gif" width="100%">
 </p>
 
-<img align="right" src="./assets/profile/sawlper.gif" width="225">
+<img align="right" src="./assets/profile/sawlper.gif" width="190">
 
 I'm doing my **bachelor's in CSE at UIU**, and I can't stop myself from overbuilding. Every repo starts as a tiny tool that should take a week, then somehow grows a database, background jobs, and a custom installer. That's why my GitHub is such a mixed bag of web stuff, Windows apps, automation, and local AI. I just keep poking at whatever grabs my attention, and I'm a backend guy anyway. I care way more about the stuff behind the screenshot than the screenshot itself.
 
