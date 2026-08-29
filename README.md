@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile/hero.webp" width="100%" alt="MD Anik Hasan, also known as Sawlper">
+  <img src="./assets/profile/hero.webp" width="100%">
 </p>
 
 <img align="right" src="./assets/profile/sawlper.gif" width="225">
