@@ -10,4 +10,4 @@ Right now I'm stuck on local AI. Running other people's models was fun for a bit
 
 <br clear="right">
 
-Feel free to poke around the pinned repos below if you want to see the mess. My portfolio and every way to say hi are over at **[www.mdanikhasan.com](https://www.mdanikhasan.com)**.
+Feel free to poke around the pinned repos below if you want to see the mess. My portfolio and every way to say hi are over at **[mdanikhasan.com](https://mdanikhasan.com)**.
